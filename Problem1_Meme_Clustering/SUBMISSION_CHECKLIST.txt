@@ -1,0 +1,61 @@
+DATASPRINT 2026 - SUBMISSION CHECKLIST
+======================================
+
+STEP 1: PREPARE FILES
+---------------------
+Required files for submission:
+[✓] notebooks/meme_clustering_solution.ipynb
+[✓] models/clustering_model.pkl
+[✓] outputs/predictions.csv
+[✓] report.txt
+
+STEP 2: CREATE GOOGLE DRIVE FOLDER
+-----------------------------------
+1. Go to: https://drive.google.com
+2. Click "New" → "New folder"
+3. Name it: "DataSprint_2026_Bhuvaneshwari_Rebba"
+4. Open the folder
+
+STEP 3: UPLOAD FILES
+--------------------
+Upload these 4 files to your Google Drive folder:
+1. notebooks/meme_clustering_solution.ipynb
+2. models/clustering_model.pkl
+3. outputs/predictions.csv
+4. report.txt
+
+STEP 4: SET FOLDER TO PUBLIC
+-----------------------------
+1. Right-click on the folder
+2. Click "Share"
+3. Click "Change to anyone with the link"
+4. Set permission to "Viewer"
+5. Click "Copy link"
+
+STEP 5: SUBMIT THE LINK
+------------------------
+1. Go to the Google Form (check WhatsApp group or competition page)
+2. Paste your Google Drive folder link
+3. Fill in your details:
+   - Name: Bhuvaneshwari Rebba
+   - Email: bhuvaneshwaritsms010@gmail.com
+   - Competition: Meme Context Clustering
+4. Submit the form
+
+STEP 6: VERIFY SUBMISSION
+--------------------------
+1. Open the Google Drive link in incognito/private window
+2. Verify all 4 files are visible and accessible
+3. Check that files can be downloaded
+
+DEADLINE: April 8, 2026, 11:59 PM IST
+
+======================================
+SUBMISSION COMPLETE! ✓
+======================================
+
+Your Google Drive Link: [Paste here after creating]
+Submission Date: [Date]
+Submission Time: [Time]
+
+======================================

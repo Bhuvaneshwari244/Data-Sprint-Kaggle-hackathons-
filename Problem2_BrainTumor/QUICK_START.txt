@@ -1,0 +1,82 @@
+============================================================
+PROBLEM 2 - DATASPRINT COMPETITION - QUICK START GUIDE
+============================================================
+
+CURRENT STATUS: Solution ready, waiting for dataset
+
+============================================================
+STEP 1: DOWNLOAD DATASET
+============================================================
+
+Go to: https://www.kaggle.com/competitions/datasprint
+
+1. Join the competition
+2. Download the dataset
+3. Extract ALL files to: Problem2_BrainTumor/data/
+
+The data folder should contain:
+- train.csv (or similar)
+- test.csv (or similar)
+- Image folders (if applicable)
+
+============================================================
+STEP 2: RUN THE SOLUTION
+============================================================
+
+From the main folder (D:\Data Sprint\), run:
+
+    RUN_PROBLEM2.bat
+
+OR manually:
+
+    cd Problem2_BrainTumor
+    py notebooks/brain_tumor_cnn.py
+
+============================================================
+STEP 3: CHECK RESULTS
+============================================================
+
+After execution, check these folders:
+
+outputs/
+  - predictions.csv (test predictions)
+  - confusion_matrix.png (performance visualization)
+  - training_history.png (training progress)
+
+models/
+  - brain_tumor_model.h5 (trained model)
+  - artifacts.pkl (model metadata)
+
+============================================================
+STEP 4: SUBMIT TO KAGGLE
+============================================================
+
+1. Go to: https://www.kaggle.com/competitions/datasprint/writeups
+2. Click "New Writeup"
+3. Fill in:
+   - Title: "DataSprint 2026 - Deep Learning CNN Solution"
+   - Description: Advanced CNN with EfficientNetB0 transfer learning
+   - Upload: outputs/predictions.csv
+   - Add visualizations from outputs/
+4. Submit!
+
+============================================================
+SOLUTION FEATURES
+============================================================
+
+- EfficientNetB0 transfer learning (pre-trained on ImageNet)
+- Advanced data augmentation
+- Fine-tuning strategy
+- Early stopping and learning rate reduction
+- Comprehensive evaluation metrics
+
+============================================================
+TROUBLESHOOTING
+============================================================
+
+If you get errors:
+1. Make sure dataset is in data/ folder
+2. Install TensorFlow: py -m pip install tensorflow
+3. Check Python version: py --version (need 3.8+)
+
+============================================================

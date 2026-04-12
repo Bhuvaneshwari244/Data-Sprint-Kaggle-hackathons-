@@ -1,0 +1,56 @@
+============================================================
+MANUAL DOWNLOAD INSTRUCTIONS - BRAIN TUMOR DATASET
+============================================================
+
+The Kaggle API requires you to join the competition first.
+
+STEP 1: JOIN THE COMPETITION
+------------------------------------------------------------
+1. Go to: https://www.kaggle.com/competitions/datasprint
+2. Click the "Join Competition" button
+3. Accept the competition rules
+
+STEP 2: DOWNLOAD THE DATASET
+------------------------------------------------------------
+Option A: Download via Browser (EASIEST)
+1. Go to: https://www.kaggle.com/competitions/datasprint/data
+2. Click "Download All" button
+3. Save the zip file
+4. Extract ALL files to: D:\Data Sprint\Problem2_BrainTumor\data\
+
+Option B: Download via Kaggle API
+1. After joining the competition, run:
+   cd Problem2_BrainTumor
+   py download_simple.py
+
+STEP 3: VERIFY DATASET
+------------------------------------------------------------
+Check that Problem2_BrainTumor/data/ contains:
+- train.csv or training images folder
+- test.csv or testing images folder
+- Any other competition files
+
+STEP 4: RUN THE SOLUTION
+------------------------------------------------------------
+From D:\Data Sprint\, run:
+   RUN_PROBLEM2.bat
+
+OR manually:
+   cd Problem2_BrainTumor
+   py notebooks/brain_tumor_cnn.py
+
+============================================================
+EXPECTED FOLDER STRUCTURE
+============================================================
+
+Problem2_BrainTumor/
+├── data/
+│   ├── train/  (or train.csv)
+│   ├── test/   (or test.csv)
+│   └── ... (other competition files)
+├── notebooks/
+│   └── brain_tumor_cnn.py
+├── models/  (will be created after running)
+└── outputs/ (will be created after running)
+
+============================================================
